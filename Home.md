@@ -1,1 +1,2 @@
-Welcome to the mars wiki!
+Welcome to the MARS wiki!
+
